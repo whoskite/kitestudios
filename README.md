@@ -126,5 +126,5 @@ The website is deployed on Vercel, while the Strapi backend is hosted on Railway
 
 ## License
 
-All rights reserved © 2024 KITESTUDIOS
+Copyright (c) 2024-2026 KITESTUDIOS LLC. All rights reserved. This is not open source: see [LICENSE](LICENSE).
 
